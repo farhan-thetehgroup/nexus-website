@@ -1,14 +1,6 @@
 /* eslint-disable prettier/prettier */
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-
-import {
-  MaskedLine,
-  useSectionEntry,
-} from "../components/common/ui/SectionEntry";
-import { CursorSpotlight } from "../components/common/ui/CursorSpotlight";
-import { DotFieldInteraction } from "../components/common/ui/DotFieldInteraction";
-import { GlowField } from "../components/common/ui/GlowField";
 import {
   Users,
   UserCheck,
@@ -25,6 +17,14 @@ import {
   Globe,
   Calendar,
 } from "lucide-react";
+
+import {
+  MaskedLine,
+  useSectionEntry,
+} from "../components/common/ui/SectionEntry";
+import { CursorSpotlight } from "../components/common/ui/CursorSpotlight";
+import { DotFieldInteraction } from "../components/common/ui/DotFieldInteraction";
+import { GlowField } from "../components/common/ui/GlowField";
 
 /* ----------------- Data ----------------- */
 const eventFormats = [

@@ -5,7 +5,6 @@ import { useScroll, useTransform, motion } from "framer-motion";
 import { Menu, X, ChevronDown } from "lucide-react";
 
 import { BRAND_LOGO_WHITE, MENU_ITEMS } from "../constants";
-
 import { GlassButton } from "./common/ui/GlassButton";
 
 export const AdvancedNavbar = ({ scrollToSection, items = MENU_ITEMS }) => {

@@ -75,19 +75,19 @@ export const EventVideoSection = () => {
             {...entry.fade(0.36, 24)}
           >
             {/* Subtle internal overlay for depth */}
-            <div className="absolute inset-0 bg-gradient-to-tr from-emerald-500/5 via-transparent to-cyan-500/5 pointer-events-none mix-blend-overlay z-10"></div>
+            <div className="absolute inset-0 bg-gradient-to-tr from-emerald-500/5 via-transparent to-cyan-500/5 pointer-events-none mix-blend-overlay z-10" />
 
             <iframe
               className="absolute inset-0 w-full h-full z-0"
               src={(() => {
                 let url = EVENT_VIDEO.videoUrl;
                 if (url.includes("watch?v="))
-                  url = url.replace("watch?v=", "embed/");
+                  {url = url.replace("watch?v=", "embed/");}
                 if (url.includes("youtu.be/"))
-                  url = url.replace(
+                  {url = url.replace(
                     "youtu.be/",
                     "www.youtube-nocookie.com/embed/",
-                  );
+                  );}
                 return url.replace(
                   /(https?:\/\/)(www\.)?youtube\.com/,
                   "$1www.youtube-nocookie.com",
@@ -96,7 +96,7 @@ export const EventVideoSection = () => {
               title={EVENT_VIDEO.title}
               allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
               allowFullScreen
-            ></iframe>
+             />
           </motion.div>
 
           {/* Right Side: Description Card (Order 3 on mobile, Top-Right on desktop) */}
