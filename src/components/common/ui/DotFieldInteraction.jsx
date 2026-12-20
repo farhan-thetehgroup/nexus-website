@@ -44,7 +44,7 @@ const dotFragmentShader = `
 
 const heavyEffectsOff = () => {
   if (window.matchMedia("(prefers-reduced-motion: reduce)").matches)
-    return true;
+    {return true;}
   // Touch/pointer-coarse devices: the interaction needs a cursor to be worth it
   return (
     window.matchMedia("(pointer: coarse)").matches &&

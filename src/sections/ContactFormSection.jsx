@@ -3,13 +3,6 @@
 /* eslint-disable no-undef */
 import { motion, useScroll, useTransform } from "framer-motion";
 import { useRef, useState } from "react";
-
-import {
-  MaskedLine,
-  useSectionEntry,
-} from "../components/common/ui/SectionEntry";
-import { GlowField } from "../components/common/ui/GlowField";
-import { GlassButton } from "../components/common/ui/GlassButton";
 import {
   Mail,
   Phone,
@@ -25,6 +18,12 @@ import {
   AlertCircle,
 } from "lucide-react";
 
+import {
+  MaskedLine,
+  useSectionEntry,
+} from "../components/common/ui/SectionEntry";
+import { GlowField } from "../components/common/ui/GlowField";
+import { GlassButton } from "../components/common/ui/GlassButton";
 import {
   EMAIL,
   MAILTO_URL,
